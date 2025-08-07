@@ -29,6 +29,7 @@
 		"compile-prod": "node esbuild.js --production",
 		"compile-dev": "node esbuild.js",
 		"compile-watch": "node esbuild.js --watch",
+		"prepare": "npm run compile-prod",
 		"tsc-b": "tsc -b",
 		"tsc-b-w": "tsc -b -w",
 		"precommit": "node build/hygiene.js",
